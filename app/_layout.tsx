@@ -248,6 +248,7 @@ function RootLayout() {
                         Accessible only when signed in + onboarding done. */}
                         <Stack.Protected guard={!!isAuthed && onboardingCompleted === true}>
                           <Stack.Screen name="(tabs)" />
+                          <Stack.Screen name="diary/[id]" />
                           <Stack.Screen name="detail/[id]" />
                           <Stack.Screen name="settings" />
                           <Stack.Screen name="support" />

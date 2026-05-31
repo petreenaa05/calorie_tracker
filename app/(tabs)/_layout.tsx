@@ -7,7 +7,7 @@
  * the screens registered here.
  */
 import { Tabs } from 'expo-router'
-import { House, Compass, Bell, CircleUser } from 'lucide-react-native'
+import { House, Compass, Bell, CircleUser, Camera } from 'lucide-react-native'
 import TabBar, { TAB_BAR_HEIGHT } from '@/components/TabBar'
 import { BG } from '@/lib/theme'
 
@@ -38,6 +38,16 @@ export default function TabsLayout() {
           tabBarLabel: 'Explore',
           tabBarIcon: ({ color, size }) => (
             <Compass size={size} color={color} strokeWidth={1.6} />
+          ),
+        }}
+      />
+
+      <Tabs.Screen
+        name="diary"
+        options={{
+          tabBarLabel: 'Diary',
+          tabBarIcon: ({ color, size }) => (
+            <Camera size={size} color={color} strokeWidth={1.6} />
           ),
         }}
       />
